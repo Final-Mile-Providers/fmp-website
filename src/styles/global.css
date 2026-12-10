@@ -20,6 +20,8 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);ba
 .menu a{font-family:'Archivo';font-weight:600;font-size:14.5px;color:var(--ink);padding:4px 0}
 .menu a:hover,.menu a[aria-current=page]{color:var(--blue)}
 .menu a:not(.btn){ color:var(--navy); }
+.menu a.call-link{white-space:nowrap}
+.cline .call-note{display:block;font-size:13px;color:var(--steel-lt);margin-top:4px}
 .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:6px}
 .burger span{width:26px;height:2.5px;background:var(--navy);border-radius:2px}
 /* hero */

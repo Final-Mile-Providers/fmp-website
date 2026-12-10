@@ -1,5 +1,5 @@
 ---
-import { nav } from '../data/site.js';
+import { nav, contact } from '../data/site.js';
 const year = new Date().getFullYear();
 ---
 <footer class="site">
@@ -9,6 +9,7 @@ const year = new Date().getFullYear();
       <div class="fmenu">
         {nav.map(i => <a href={i.href}>{i.label}</a>)}
         <a href="/privacy">Privacy Policy</a>
+        <a href={contact.phoneHref} aria-label={`Call ${contact.phoneDisplay}`}>Call {contact.phoneDisplay}</a>
       </div>
     </div>
     <div class="cr">

@@ -88,7 +88,7 @@ Roberto's approval is required, stated as the exact change, before touching:
 
 ## 7. Brand
 
-- Colors (CSS variables in `global.css`): navy `#0B1E3B`, navy2 `#10294d`, blue `#1B4D9B`, blue-br `#2E6BD4`, red `#C8102E`, steel `#7C8695`, steel-light `#AEB6C2`, ink `#152238`, paper `#F4F6FA`, line `#e5e9f0`.
+- Colors (CSS variables in `global.css`): navy `#0B1E3B`, navy2 `#10294d`, blue `#1B4D9B`, blue-br `#2E6BD4`, red `#C8102E`, steel `#7C8695`, steel-lt `#AEB6C2`, ink `#152238`, paper `#F4F6FA`, line `#e5e9f0`.
 - Fonts: Archivo (display), Inter (body), from Google Fonts (loaded in `Base.astro`).
 - Favicon: a single PNG, `/img/logo-shield.png`.
 - Tagline: "Delivering excellence, every mile."

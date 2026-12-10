@@ -9,7 +9,7 @@ import { contact, WEB3FORMS_KEY } from '../data/site.js';
       <h2 class="disp">Let's move your last mile</h2>
       <div class="cline"><div class="k">Address</div><span>{contact.addressLine1}<br />{contact.addressLine2}</span></div>
       <div class="cline"><div class="k">Email</div><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
-      <div class="cline"><div class="k">Phone</div><a href={contact.phoneHref}>{contact.phoneDisplay}</a></div>
+      <div class="cline"><div class="k">Phone</div><span><a href={contact.phoneHref}>{contact.phoneDisplay}</a><br /><small class="call-note">Tap to call. Answered by Sona, our AI assistant.</small></span></div>
       <div class="cline"><div class="k">WhatsApp</div><a href={contact.whatsapp} target="_blank" rel="noopener">Chat with us</a></div>
       <div class="cline"><div class="k">Contact</div><span>{contact.person}</span></div>
       <div class="social">
