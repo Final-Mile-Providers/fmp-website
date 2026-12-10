@@ -1,6 +1,6 @@
 export const contact = {
-  phoneDisplay: "+1 (201) 753-1312",
-  phoneHref: "tel:+12017531312",
+  phoneDisplay: "+1 (656) 248-4656",
+  phoneHref: "tel:+16562484656",
   whatsapp: "https://wa.me/12017531312",
   email: "sales@finalmileproviders.com",
   addressLine1: "5830 E 2nd St, Ste 7000 #27714",
