@@ -100,7 +100,6 @@ Roberto's approval is required, stated as the exact change, before touching:
 |---|---|
 | Unused files | `public/img/`: Experienced-leadership.webp, Talent-focus.webp, warehouse.jpg, who-we-are-team.webp, who-we-are-team-sm.webp. `public/img/logos/`: aj-madison.png, aj-madison-gray.png, aj-madison-gray.webp (the site uses aj-madison.webp), plus logos of brands commented out in `site.js`: arhaus.png, best-buy.png, crate-barrel.png, williams-sonoma.png |
 | Not built yet | 404 page, sitemap.xml, robots.txt, full favicon set, analytics, chat widget |
-| Privacy page | Carries a visible "general template" note. Any edit needs Roberto's approval |
 | Team photo | `width`/`height` are missing on the Who-we-are team image (`/img/who-we-are-team.jpg`); restoring them with `width:100%; height:auto` would stop layout shift |
 
 ## 9. People
